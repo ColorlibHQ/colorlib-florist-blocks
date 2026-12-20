@@ -1,0 +1,65 @@
+{
+	"title": "Wedding studio",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#37192a"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#913451"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#faede9"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#913451"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#37192a"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#37192a"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#37192a"
+				}
+			]
+		}
+	}
+}

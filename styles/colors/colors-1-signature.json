@@ -1,0 +1,65 @@
+{
+	"title": "Florist",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#271b23"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#bb235d"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#fff5f4"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#bb235d"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#271b23"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#271b23"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#271b23"
+				}
+			]
+		}
+	}
+}

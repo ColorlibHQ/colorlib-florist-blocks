@@ -1,0 +1,144 @@
+{
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1240px"
+		},
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#271b23"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#bb235d"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#fff5f4"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#bb235d"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#271b23"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#271b23"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#271b23"
+				}
+			]
+		},
+		"typography": {
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "1rem"
+				},
+				{
+					"slug": "x-small",
+					"name": "Caption",
+					"size": ".85rem"
+				}
+			],
+			"fontFamilies": [
+				{
+					"name": "Libre Baskerville",
+					"slug": "display",
+					"fontFamily": "Libre Baskerville, Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Libre Baskerville",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"src": [
+								"file:./assets/fonts/libre-baskerville-latin-700-normal.woff2"
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|display",
+					"fontWeight": "700",
+					"lineHeight": "1.12"
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": "system-ui, sans-serif",
+			"lineHeight": "1.55",
+			"fontSize": "1.0625rem"
+		},
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"spacing": {
+			"blockGap": "1.25rem"
+		}
+	},
+	"customTemplates": [
+		{
+			"name": "page-no-title",
+			"title": "Page without title",
+			"postTypes": [
+				"page"
+			]
+		}
+	],
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	]
+}

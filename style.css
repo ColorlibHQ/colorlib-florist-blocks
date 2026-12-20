@@ -1,0 +1,19 @@
+/*
+Theme Name: Colorlib Florist
+Theme URI: https://colorlib.com/wp/themes/colorlib-florist/
+Author URI: https://colorlib.com/
+Copyright (C) 2026 Colorlib
+Tags: full-site-editing, block-patterns, custom-logo, translation-ready, blog
+Version: 1.0.0
+Author: Colorlib
+Description: Flowers, wedding arrangements and houseplants with product finders and an interactive wedding budget. Choose a design under Appearance > Starter Sites.
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: colorlib-florist
+Update URI: https://updates.colorlib.com/theme/colorlib-florist.json
+*/
+
+body { margin: 0; overflow-wrap: anywhere; }

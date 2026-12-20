@@ -1,0 +1,15 @@
+{
+	"title": "Alternative",
+	"version": 3,
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "system-ui, sans-serif",
+					"fontWeight": "700",
+					"lineHeight": "1.12"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"title": "Signature",
+	"version": 3,
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|display",
+					"fontWeight": "700",
+					"lineHeight": "1.12"
+				}
+			}
+		}
+	}
+}

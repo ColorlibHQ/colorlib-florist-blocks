@@ -1,0 +1,65 @@
+{
+	"title": "Plant shop",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#142819"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#346844"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#edf5eb"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#346844"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#142819"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#142819"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#142819"
+				}
+			]
+		}
+	}
+}
