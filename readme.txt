@@ -1,5 +1,5 @@
 === Colorlib Florist ===
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -8,7 +8,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Flowers, wedding arrangements and houseplants with product finders and an interactive wedding budget. Choose a design under Appearance → Starter Sites.
 
-Version 1.0.0 · WordPress 6.6 or newer · PHP 7.4 or newer · Tested through WordPress 7.2.
+Version 1.0.1 · WordPress 6.6 or newer · PHP 7.4 or newer · Tested through WordPress 7.2.
 
 [Theme page](https://colorlib.com/wp/themes/colorlib-florist/) · [Download ZIP](https://updates.colorlib.com/download/theme/colorlib-florist.zip) · [Releases](https://github.com/ColorlibHQ/colorlib-florist-blocks/releases)
 
@@ -35,5 +35,7 @@ The active theme checks updates.colorlib.com through WordPress. Site owners can 
 Copyright (C) 2026 Colorlib. Code and original Colorlib artwork are GPL v2 or later. Fonts retain their included SIL Open Font License. See media-credits.json for each bundled image and its source. The theme screenshot uses those same assets. Photos retain the [Unsplash License](https://unsplash.com/license) or [CC0](https://wordpress.org/photos/license/) as marked. No endorsement is implied. Check the rights needed for your own use before publishing personal or commercial claims.
 
 ## Changelog
+
+1.0.1 — Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
 
 1.0.0 — Initial release with editable block layouts, optional guided setup, interactive tools and dashboard updates.

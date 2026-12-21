@@ -1,7 +1,7 @@
 <?php
 /** Native starter and editor support. */
 defined( 'ABSPATH' ) || exit;
-const COLORLIB_FLORIST_VERSION = '1.0.0';
+const COLORLIB_FLORIST_VERSION = '1.0.1';
 const COLORLIB_FLORIST_SETUP_FLAG = 'colorlib_florist_setup_complete';
 require get_parent_theme_file_path( 'inc/starter-core.php' );
 require get_parent_theme_file_path( 'inc/starter-content.php' );
@@ -81,3 +81,5 @@ add_filter( 'colorlib_florist_starter_catalog', static function ( $content ) {
 	}
 	return $content;
 } );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
